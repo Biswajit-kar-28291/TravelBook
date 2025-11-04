@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1",
+    "name": "Santorini, Greece",
+    "country": "Greece",
+    "description": "Experience the magic of white-washed buildings and stunning sunsets over the Aegean Sea.",
+    "price": 1299,
+    "rating": 4.9,
+    "reviews": 2847,
+    "image": "/src/assets/destinations/santorini.jpg",
+    "category": "Beach",
+    "duration": "7 days",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "name": "Tokyo, Japan",
+    "country": "Japan",
+    "description": "Immerse yourself in the perfect blend of ancient tradition and cutting-edge technology.",
+    "price": 1899,
+    "rating": 4.8,
+    "reviews": 3521,
+    "image": "/src/assets/destinations/tokyo.jpg",
+    "category": "City",
+    "duration": "10 days",
+    "featured": true
+  },
+  {
+    "id": "3",
+    "name": "Paris, France",
+    "country": "France",
+    "description": "Fall in love with the City of Light, from the Eiffel Tower to charming cafés.",
+    "price": 1599,
+    "rating": 4.7,
+    "reviews": 4128,
+    "image": "/src/assets/destinations/paris.jpg",
+    "category": "City",
+    "duration": "6 days",
+    "featured": true
+  },
+  {
+    "id": "4",
+    "name": "Maldives",
+    "country": "Maldives",
+    "description": "Luxury overwater villas and pristine beaches in a tropical paradise.",
+    "price": 2499,
+    "rating": 5.0,
+    "reviews": 1893,
+    "image": "/src/assets/destinations/maldives.jpg",
+    "category": "Beach",
+    "duration": "5 days",
+    "featured": true
+  },
+  {
+    "id": "5",
+    "name": "Bali, Indonesia",
+    "country": "Indonesia",
+    "description": "Discover ancient temples, lush rice terraces, and vibrant culture.",
+    "price": 999,
+    "rating": 4.8,
+    "reviews": 3647,
+    "image": "/src/assets/destinations/bali.jpg",
+    "category": "Adventure",
+    "duration": "8 days",
+    "featured": false
+  },
+  {
+    "id": "6",
+    "name": "New York City, USA",
+    "country": "USA",
+    "description": "The city that never sleeps, packed with iconic landmarks and world-class culture.",
+    "price": 1799,
+    "rating": 4.6,
+    "reviews": 5234,
+    "image": "/src/assets/destinations/newyork.jpg",
+    "category": "City",
+    "duration": "5 days",
+    "featured": false
+  }
+]
